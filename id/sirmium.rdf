@@ -27,10 +27,10 @@
         <skos:definition xml:lang="en">The mint at the ancient site of Sirmium in Pannonia.</skos:definition>
         <skos:closeMatch rdf:resource="https://pleiades.stoa.org/places/207447"/>
         <skos:closeMatch rdf:resource="http://dbpedia.org/resource/Sirmium"/>
-        <skos:closeMatch rdf:resource="http://geonames.org/3190103"/>
+        <skos:closeMatch rdf:resource="https://sws.geonames.org/3190103/"/>
         <skos:closeMatch rdf:resource="http://collection.britishmuseum.org/id/place/x38508"/>
         <geo:location rdf:resource="http://nomisma.org/id/sirmium#this"/>
-        <skos:closeMatch rdf:resource="http://sws.geonames.org/3190103/"/>
+        <skos:closeMatch rdf:resource="https://sws.geonames.org/3190103/"/>
         <skos:closeMatch rdf:resource="http://vocab.getty.edu/tgn/7015491"/>
         <skos:closeMatch rdf:resource="http://www.wikidata.org/entity/Q833060"/>
         <skos:prefLabel xml:lang="pt">Sirmium</skos:prefLabel>

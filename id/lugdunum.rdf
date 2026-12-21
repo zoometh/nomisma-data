@@ -21,7 +21,7 @@
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
         <dcterms:isPartOf rdf:resource="http://nomisma.org/id/roman_numismatics"/>
         <skos:prefLabel xml:lang="en">Lugdunum</skos:prefLabel>
-        <skos:definition xml:lang="en">The mint at the ancient site of Lugdunum in Gaul.</skos:definition>
+        <skos:definition xml:lang="en">The mint at the ancient site of Lugdunum in Gaul. For the medieval and modern mint, see nomisma.org/id/lyon.</skos:definition>
         <skos:closeMatch rdf:resource="http://dbpedia.org/resource/Lugdunum"/>
         <skos:closeMatch rdf:resource="https://pleiades.stoa.org/places/167717"/>
         <skos:prefLabel xml:lang="de">Lugdunum</skos:prefLabel>
@@ -40,7 +40,7 @@
         <skos:prefLabel xml:lang="es">Lugdunum</skos:prefLabel>
         <skos:prefLabel xml:lang="ca">Lugdunum</skos:prefLabel>
         <skos:closeMatch rdf:resource="http://collection.britishmuseum.org/id/place/x29284"/>
-        <skos:closeMatch rdf:resource="http://geonames.org/2996944"/>
+        <skos:closeMatch rdf:resource="https://sws.geonames.org/2996944/"/>
         <skos:prefLabel xml:lang="bg">Лунгудунум</skos:prefLabel>
         <geo:location rdf:resource="http://nomisma.org/id/lugdunum#this"/>
         <skos:closeMatch rdf:resource="http://www.wikidata.org/entity/Q665"/>
@@ -56,7 +56,7 @@
         <skos:prefLabel xml:lang="ne">लुग्डनम</skos:prefLabel>
         <skos:closeMatch rdf:resource="https://www.freebase.com/m/02tt4l"/>
         <skos:closeMatch rdf:resource="http://viaf.org/viaf/316732274"/>
-        <skos:closeMatch rdf:resource="http://sws.geonames.org/2996944/"/>
+        <skos:closeMatch rdf:resource="https://sws.geonames.org/2996944/"/>
         <skos:closeMatch rdf:resource="http://vocab.getty.edu/tgn/7008772"/>
         <skos:prefLabel xml:lang="id">Lugdunum</skos:prefLabel>
         <skos:prefLabel xml:lang="ja">ルグドゥヌム</skos:prefLabel>
@@ -117,6 +117,14 @@
                 <rdf:type rdf:resource="http://www.w3.org/ns/prov#Modify"/>
 					           <prov:atTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-06-04T13:40:19.581Z</prov:atTime>
 					           <prov:wasAssociatedWith rdf:resource="http://nomisma.org/editor/egruber"/>
+					           <dcterms:type>manual</dcterms:type>
+				        </prov:Activity>
+        </prov:activity>
+        <prov:activity>
+            <prov:Activity>
+                <rdf:type rdf:resource="http://www.w3.org/ns/prov#Modify"/>
+					           <prov:atTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-02T09:21:43.739Z</prov:atTime>
+					           <prov:wasAssociatedWith rdf:resource="http://nomisma.org/editor/cweiss"/>
 					           <dcterms:type>manual</dcterms:type>
 				        </prov:Activity>
         </prov:activity>

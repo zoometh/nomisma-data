@@ -31,11 +31,11 @@
       <skos:closeMatch rdf:resource="http://dbpedia.org/resource/Acre,_Israel"/>
       <skos:closeMatch rdf:resource="https://pleiades.stoa.org/places/678010"/>
       <skos:closeMatch rdf:resource="http://collection.britishmuseum.org/id/place/x49780"/>
-      <skos:closeMatch rdf:resource="http://geonames.org/295721"/>
+      <skos:closeMatch rdf:resource="https://sws.geonames.org/295721/"/>
       <geo:location rdf:resource="http://nomisma.org/id/ace_ptolemais#this"/>
       <skos:broader rdf:resource="http://nomisma.org/id/phoenicia"/>
       <skos:altLabel xml:lang="en">Ptolemais-Ake</skos:altLabel>
-      <skos:closeMatch rdf:resource="http://sws.geonames.org/295721/"/>
+      <skos:closeMatch rdf:resource="https://sws.geonames.org/295721/"/>
       <skos:closeMatch rdf:resource="http://vocab.getty.edu/tgn/7001354"/>
       <skos:closeMatch rdf:resource="http://www.wikidata.org/entity/Q126084"/>
       <skos:prefLabel xml:lang="pl">Akka</skos:prefLabel>
