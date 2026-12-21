@@ -18,7 +18,7 @@
          xmlns:crmdig="http://www.ics.forth.gr/isl/CRMdig/"
          xmlns:osgeo="http://data.ordnancesurvey.co.uk/ontology/geometry/">
     <nmo:Denomination rdf:about="http://nomisma.org/id/dinar">
-        <skos:prefLabel xml:lang="en">Dinar</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">ceci est ma nouvelle appelation de DINAR</skos:prefLabel>
         <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
         <skos:definition xml:lang="en">Term to describe the standard gold unit in Islamic, Sasanian, and Kushan numismatics.</skos:definition>
         <skos:inScheme rdf:resource="http://nomisma.org/id/"/>
